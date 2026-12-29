@@ -22,7 +22,7 @@
 // Geometry is the canonical avatar mark (internal/brand/avatar_heartbeat_v3.svg,
 // 680x680 art): the triple-stroke polyline plus its six diamond/square markers,
 // on the #12002e void background, square caps, no gradients/rounded — per the
-// brand rules in internal/brand/CLAUDE.md.
+// brand rules in internal/brand/AGENTS.md.
 //
 // Run with: go run ./gen  (from internal/splash), or `go generate ./...`.
 package main

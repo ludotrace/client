@@ -41,7 +41,7 @@ func makeOld(t *testing.T, path string) {
 	}
 }
 
-// TestOrphanThresholdValue pins the inactivity boundary. The docs (CLAUDE.md
+// TestOrphanThresholdValue pins the inactivity boundary. The docs (AGENTS.md
 // Watcher Logic, README, PRD) all quote this number, so a change here must be a
 // deliberate one that updates them too.
 func TestOrphanThresholdValue(t *testing.T) {
